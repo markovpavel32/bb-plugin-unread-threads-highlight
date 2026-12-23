@@ -1,6 +1,6 @@
 {
   "name": "bb-plugin-unread-threads-highlight",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "MIT",
   "author": "Pavel Markov (https://github.com/markovpavel32)",
   "homepage": "https://github.com/markovpavel32/bb-plugin-unread-threads-highlight#readme",
@@ -15,9 +15,9 @@
   },
   "bb": {
     "name": "Unread Threads Highlight",
-    "description": "Marks unread threads in the sidebar with a flat tint and a pulsing accent bar, and accents project headers that hold unread threads.",
+    "description": "Spot unread threads in the sidebar even when their project is collapsed.",
     "branding": {
-      "icon": "BellDot"
+      "icon": "./icon.svg"
     },
     "server": "./server.ts",
     "app": "./app.tsx",
@@ -39,5 +39,22 @@
     "cron-parser": "^5.5.0",
     "hono": "^4.11.9",
     "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "bb-plugin",
+    "unread",
+    "notifications",
+    "sidebar",
+    "projects",
+    "accessibility"
+  ],
+  "bbMarketplace": {
+    "category": "thread-management",
+    "secondaryCategories": [
+      "notifications"
+    ],
+    "screenshots": [
+      "./screenshots/unread.jpg"
+    ]
   }
 }
